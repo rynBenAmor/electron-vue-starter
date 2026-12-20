@@ -1,18 +1,14 @@
 {
   "compilerOptions": {
     "strict": true,
-
-    // Use ES Module syntax (import/export)
     "target": "ESNext",
     "module": "NodeNext",
-
-    // Output compiled JS to this folder
+    "moduleResolution": "NodeNext",
+    "rootDir": ".",
     "outDir": "../../dist-electron",
-
-    // Prevent casing bugs across OSes
+    "sourceMap": true,
     "forceConsistentCasingInFileNames": true,
-
-    // Don't type-check dependencies
     "skipLibCheck": true
-  }
+  },
+  "include": ["./**/*.ts", "./**/*.cts"]
 }

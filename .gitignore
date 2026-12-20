@@ -1,6 +1,13 @@
 dist-electron
 dist-vue
+release
 .vscode
+.agents
+
+# Environment files
+.env
+.env.*
+!.env.example
 
 # Logs
 logs

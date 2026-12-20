@@ -1,35 +1,26 @@
-<template>
+<script setup>
+import HelloWorld from "./components/HelloWorld.vue";
+</script>
 
+<template>
   <div class="container">
-    <a>
-      <img src="../../favicon.png" class="logo electron" alt="electron logo" />
+    <a
+      href="https://www.electronjs.org/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img src="../../favicon.png" class="logo electron" alt="Electron logo" />
     </a>
 
     <h1>+</h1>
 
-    <a href="https://vuejs.org/" target="_blank">
+    <a href="https://vuejs.org/" target="_blank" rel="noopener noreferrer">
       <img src="./assets/vue.svg" class="logo vue" alt="Vue logo" />
     </a>
   </div>
 
   <HelloWorld msg="Hello Electron + Vue" />
-
 </template>
-
-<script>
-import HelloWorld from "./components/HelloWorld.vue";
-export default {
-  name: "App",
-  components: {
-    HelloWorld,
-  },
-
-  mounted() {
-    window.ElectronAPI.TestPreload();
-    console.log("centralized logging works !");
-  },
-};
-</script>
 
 <style scoped>
 .logo {

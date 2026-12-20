@@ -1,17 +1,26 @@
 {
-  "appId": "com.electron_with_vue.test_project",
-  "files": ["dist-electron", "dist-vue"],
-  "icon": "./favicon.png",
-  
-  "mac": {
-    "target": "dmg"
+  "appId": "com.electronwithvue.starter",
+  "productName": "Electron Vue Starter",
+  "copyright": "Copyright © 2026 Rayen",
+  "asar": true,
+  "directories": {
+    "output": "release"
   },
-
+  "files": [
+    "dist-electron/**/*",
+    "dist-vue/**/*",
+    "!**/*.map"
+  ],
+  "icon": "./favicon.png",
+  "afterPack": "./scripts/afterPack.js",
+  "mac": {
+    "target": "dmg",
+    "hardenedRuntime": true
+  },
   "linux": {
     "target": "AppImage",
     "category": "Utility"
   },
-
   "win": {
     "target": ["portable", "msi"]
   }
